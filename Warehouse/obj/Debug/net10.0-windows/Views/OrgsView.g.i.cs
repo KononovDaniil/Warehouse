@@ -85,7 +85,7 @@ namespace Warehouse.Views {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Warehouse;component/views/orgsview.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Warehouse;V1.0.0.0;component/views/orgsview.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Views\OrgsView.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

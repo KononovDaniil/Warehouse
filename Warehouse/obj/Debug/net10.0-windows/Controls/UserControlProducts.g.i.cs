@@ -77,7 +77,7 @@ namespace Warehouse.Controls {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Warehouse;component/controls/usercontrolproducts.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Warehouse;V1.0.0.0;component/controls/usercontrolproducts.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\..\Controls\UserControlProducts.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -16,5 +16,5 @@ C:\Users\konon\source\repos\Warehouse\Warehouse\App.xaml
 207469457603
 Controls\UserControlOrders.xaml;Controls\UserControlProducts.xaml;Controls\UserControlWarehouses.xaml;MainWindow.xaml;Resources\DictionaryBasic.xaml;Views\OrderWindow.xaml;Views\OrgDeleteWindow.xaml;Views\OrgModWindow.xaml;Views\OrgsView.xaml;Views\ProductDeleteWindow.xaml;Views\ProductModWindow.xaml;Views\SimpleInputWindow.xaml;Views\WhDeleteWindow.xaml;Views\WhModWindow.xaml;
 
-False
+True
 
